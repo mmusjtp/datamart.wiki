@@ -1,0 +1,5 @@
+Person table
+
+[screenshot]
+
+[mappings]
